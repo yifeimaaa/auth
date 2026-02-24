@@ -6,6 +6,7 @@ Rails.application.routes.draw do
   resources "users"
 
   resources "sessions"
+  # 7 REST routes
   # get("/sessions", {:controller => "sessions", :action => "index"})
   # get("/sessions/:id", {:controller => "sessions", :action => "show"})
   # get("/sessions/new", {:controller => "sessions", :action => "new"})
